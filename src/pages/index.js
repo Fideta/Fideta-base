@@ -175,13 +175,13 @@ export default function Home() {
 
                     <ul className={styles.latestList}>
                       <li>
-                        <Link to="/docs/produits/ristabil">Ristabil</Link> Sans preuves toniques.      
+                        <Link to="/docs/produits/rub-actifs">RUB•ACTIFS®</Link> Potentiellement dangeureux.      
                       </li>
                       <li>
-                        <Link to="/docs/produits/melioran-d-biotic">Melioran D-biotic</Link> Alors là on a plutôt des indices que ça ne marche pas.      
+                        <Link to="/docs/produits/ristabil">Ristabil</Link> Sans preuves toniques.     
                       </li>
                       <li>
-                        <Link to="/docs/produits/melioran-calm">Melioran Calm</Link> Des revendications claires sans preuves fortes.   
+                        <Link to="/docs/produits/melioran-d-biotic">Melioran D-biotic</Link> Alors là on a plutôt des indices que ça ne marche pas. 
                       </li>
                     </ul>
 
